@@ -1,0 +1,64 @@
+{
+  "citation": "",
+  "description": "",
+  "features": {
+    "clip_id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "text": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "language": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "emotion": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "speaker_id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "source_url": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "license": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "duration_sec": {
+      "dtype": "float64",
+      "_type": "Value"
+    },
+    "speech_sec": {
+      "dtype": "float64",
+      "_type": "Value"
+    },
+    "speech_ratio": {
+      "dtype": "float64",
+      "_type": "Value"
+    },
+    "snr_db": {
+      "dtype": "float64",
+      "_type": "Value"
+    },
+    "silence_ratio": {
+      "dtype": "float64",
+      "_type": "Value"
+    },
+    "language_probability": {
+      "dtype": "float64",
+      "_type": "Value"
+    },
+    "audio": {
+      "sampling_rate": 16000,
+      "_type": "Audio"
+    }
+  },
+  "homepage": "",
+  "license": ""
+}

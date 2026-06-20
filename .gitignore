@@ -1,0 +1,33 @@
+# Environment / secrets
+.env
+*.key
+
+# Data artifacts (large audio) - keep metadata, not raw audio
+data/raw/
+data/processed/
+data/segments/
+data/output/
+*.wav
+*.mp3
+*.m4a
+*.opus
+*.webm
+*.flac
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+*.egg-info/
+
+# OS
+.DS_Store
+
+# HF / model caches
+.cache/
+
+# Reports build artifacts (keep final PDF)
+reports/*.aux
+reports/*.log
